@@ -1,0 +1,7 @@
+{
+    "service_type_name": "Your Service Type Name",
+    "service_type_id": "your_service_type_id",
+    "team_id": "your_team_id",
+    "telegram_chat_id": "your_telegram_chat_id",
+    "message_template": "Hey team, we still have a few open positions for *{}*\\. \nPlease reply to this message if you are available to serve any of these positions: \n{}"
+}

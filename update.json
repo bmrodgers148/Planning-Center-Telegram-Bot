@@ -1,0 +1,38 @@
+{
+    "version": "2.0",
+    "routeKey": "$default",
+    "rawPath": "/",
+    "rawQueryString": "",
+    "headers": {
+        "content-length": "1530",
+        "x-amzn-tls-cipher-suite": "ECDHE-RSA-AES128-GCM-SHA256",
+        "x-amzn-tls-version": "TLSv1.2",
+        "x-amzn-trace-id": "Root=1-00000000-000000000000000000000000",
+        "x-forwarded-proto": "https",
+        "host": "your-lambda-id.lambda-url.us-east-1.on.aws",
+        "x-forwarded-port": "443",
+        "content-type": "application/json",
+        "x-forwarded-for": "0.0.0.0",
+        "accept-encoding": "gzip, deflate"
+    },
+    "requestContext": {
+        "accountId": "anonymous",
+        "apiId": "your-lambda-id",
+        "domainName": "your-lambda-id.lambda-url.us-east-1.on.aws",
+        "domainPrefix": "your-lambda-id",
+        "http": {
+            "method": "POST",
+            "path": "/",
+            "protocol": "HTTP/1.1",
+            "sourceIp": "0.0.0.0",
+            "userAgent": "None"
+        },
+        "requestId": "00000000-0000-0000-0000-000000000000",
+        "routeKey": "$default",
+        "stage": "$default",
+        "time": "01/Jan/2024:00:00:00 +0000",
+        "timeEpoch": 1700000000000
+    },
+    "body": "{\"update_id\":100000000,\n\"callback_query\":{\"id\":\"0000000000000000000\",\"from\":{\"id\":000000000,\"is_bot\":false,\"first_name\":\"First\",\"last_name\":\"Last\",\"username\":\"your_username\",\"language_code\":\"en\"},\"message\":{\"message_id\":1,\"from\":{\"id\":000000000,\"is_bot\":true,\"first_name\":\"Your Bot Name\",\"username\":\"YourBotUsername\"},\"chat\":{\"id\":-123456789,\"title\":\"Your Group Name\",\"type\":\"group\",\"all_members_are_administrators\":true},\"date\":1700000000,\"edit_date\":1700000000,\"text\":\"Hey team, we still have a few open positions for Your Service Jan 1 9:00 AM. \\nPlease reply to this message if you are available to serve any of these positions: \\nPosition A: 1 needed \\nPosition B: 1 needed \\nPosition C: 1 needed\",\"entities\":[{\"offset\":49,\"length\":24,\"type\":\"bold\"},{\"offset\":160,\"length\":13,\"type\":\"strikethrough\"},{\"offset\":160,\"length\":5,\"type\":\"bold\"},{\"offset\":177,\"length\":6,\"type\":\"bold\"},{\"offset\":195,\"length\":6,\"type\":\"bold\"}],\"reply_markup\":{\"inline_keyboard\":[[{\"text\":\"Position A\",\"callback_data\":\"service_type_id;plan_id;team_id;Position A\"}],[{\"text\":\"Position B\",\"callback_data\":\"service_type_id;plan_id;team_id;Position B\"}],[{\"text\":\"Position C\",\"callback_data\":\"service_type_id;plan_id;team_id;Position C\"}]]}},\"chat_instance\":\"0000000000000000000\",\"data\":\"service_type_id;plan_id;team_id;Position A\"}}",
+    "isBase64Encoded": false
+}
